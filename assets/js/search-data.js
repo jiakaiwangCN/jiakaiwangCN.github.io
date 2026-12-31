@@ -37,7 +37,40 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-summer",
+        },{id: "post-31岁又怎样",
+        
+          title: "31岁又怎样",
+        
+        description: "坚持记录每一年值得或不值得记录的感悟。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/year-end-2026/";
+          
+        },
+      },{id: "post-临江仙-今天谁又迷茫了",
+        
+          title: "临江仙.今天谁又迷茫了？",
+        
+        description: "三餐兼一梦，便是好华年。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/linjiangxian-mimang/";
+          
+        },
+      },{id: "post-柏舟",
+        
+          title: "柏舟",
+        
+        description: "我心匪石，不可转也。",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/bozhou/";
+          
+        },
+      },{id: "post-summer",
         
           title: "Summer",
         
@@ -453,6 +486,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-one-paper-attribution-vergence-a-mechanistic-indicator-across-grokking-and-adversarial-transfer-is-accepted-by-iclr-2027-congrats-to-jin-hu-and-co-authors",
           title: 'One paper, Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer, is...',
+          description: "",
+          section: "News",},{id: "news-one-paper-entropy-aware-auditing-framework-of-copyrighted-materials-in-large-language-models-is-accepted-by-ieee-transactions-on-information-forensics-and-security-tifs-congrats-to-ruihan-hu-and-co-authors",
+          title: 'One paper, Entropy-Aware Auditing Framework of Copyrighted Materials in Large Language Models, is...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
